@@ -1,0 +1,434 @@
+{
+  "version": "0.4",
+  "last_review": "2025-08-20",
+  "vendors": [
+    "Medtronic",
+    "Abbott",
+    "Boston Scientific",
+    "Biotronik",
+    "MicroPort"
+  ],
+  "models": [
+    {
+      "manufacturer": "Medtronic",
+      "family": "Azure",
+      "model": "Azure XT DR MRI",
+      "device_type": "PM",
+      "release_year": 2019,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "Attivare modalità MRI secondo IFU; limiti SAR secondo IFU"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Forno a microonde",
+            "status": "consentito",
+            "notes": "Uso normale"
+          },
+          {
+            "item": "Piano a induzione",
+            "status": "condizionato",
+            "notes": ">= 30–60 cm; non avvicinare il torace"
+          }
+        ],
+        "power_tools": [
+          {
+            "item": "Trapano",
+            "status": "attenzione",
+            "notes": "Preferire a batteria"
+          }
+        ],
+        "aesthetic_devices": [
+          {
+            "item": "Diatermia/TECAR",
+            "status": "controindicato",
+            "notes": "Non usare su portatori di CIED"
+          }
+        ],
+        "medical_procedures": [
+          {
+            "item": "RM",
+            "status": "condizionato",
+            "notes": "Protocollo IFU e centro"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "IFU",
+          "citation": "Medtronic Azure MRI SureScan IFU",
+          "url": "https://manuals.medtronic.com/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Abbott",
+      "family": "Assurity MRI",
+      "model": "2272",
+      "device_type": "PM",
+      "release_year": 2017,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "MRI‑Ready Systems Manual"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Cuffie/auricolari magnetici",
+            "status": "attenzione",
+            "notes": ">=15–30 cm dal device"
+          }
+        ],
+        "aesthetic_devices": [
+          {
+            "item": "TENS/EMS",
+            "status": "condizionato",
+            "notes": "Elettrodi lontani da generatore/lead"
+          }
+        ],
+        "medical_procedures": [
+          {
+            "item": "RM",
+            "status": "condizionato",
+            "notes": "Seguire MRI‑Ready"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "LG",
+          "citation": "Abbott MRI‑Ready Manual",
+          "url": "https://manuals.eifu.abbott/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Boston Scientific",
+      "family": "Accolade MRI",
+      "model": "L331",
+      "device_type": "PM",
+      "release_year": 2015,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "ImageReady"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Piano a induzione",
+            "status": "condizionato",
+            "notes": ">=30–60 cm"
+          }
+        ],
+        "aesthetic_devices": [
+          {
+            "item": "Diatermia",
+            "status": "controindicato",
+            "notes": "Non usare"
+          }
+        ],
+        "medical_procedures": [
+          {
+            "item": "RM",
+            "status": "condizionato",
+            "notes": "Protocollo ImageReady"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "IFU",
+          "citation": "Brady Pacer Technical Manual",
+          "url": "https://www.bostonscientific.com/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Biotronik",
+      "family": "Edora",
+      "model": "Edora 8 DR‑T",
+      "device_type": "PM",
+      "release_year": 2017,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "ProMRI"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Altoparlanti/magneti",
+            "status": "attenzione",
+            "notes": ">=15–30 cm"
+          },
+          {
+            "item": "Coperta elettrica",
+            "status": "consentito",
+            "notes": "Uso normale"
+          },
+          {
+            "item": "Spazzolino elettrico",
+            "status": "consentito",
+            "notes": "Uso normale"
+          },
+          {
+            "item": "Rasoio elettrico",
+            "status": "consentito",
+            "notes": "Uso normale"
+          },
+          {
+            "item": "Robot aspirapolvere",
+            "status": "consentito",
+            "notes": "Uso normale"
+          }
+        ],
+        "aesthetic_devices": [
+          {
+            "item": "Magnetoterapia",
+            "status": "attenzione",
+            "notes": "Valutare potenza/frequenza"
+          }
+        ],
+        "medical_procedures": [
+          {
+            "item": "Cardioversione esterna",
+            "status": "condizionato",
+            "notes": "Placche lontane dal generatore"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "Patient",
+          "citation": "Guida CEM BIOTRONIK 2018",
+          "url": "localfile:biotronik_pdf"
+        }
+      ]
+    },
+    {
+      "manufacturer": "MicroPort",
+      "family": "KORA",
+      "model": "KORA 250 DR",
+      "device_type": "PM",
+      "release_year": 2014,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T",
+        "conditions": "Per IFU"
+      },
+      "compatibility": {
+        "aesthetic_devices": [
+          {
+            "item": "Diatermia",
+            "status": "controindicato",
+            "notes": "Controindicata"
+          }
+        ],
+        "home_appliances": [
+          {
+            "item": "Microonde",
+            "status": "consentito",
+            "notes": "Uso normale"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "IFU",
+          "citation": "KORA 250 IFU",
+          "url": "https://microport.com/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Medtronic",
+      "family": "Evera MRI",
+      "model": "Evera MRI XT DR",
+      "device_type": "ICD",
+      "release_year": 2016,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "Disattivare terapie ICD per MRI; IFU"
+      },
+      "compatibility": {
+        "power_tools": [
+          {
+            "item": "Smerigliatrice",
+            "status": "attenzione",
+            "notes": ">=30 cm; preferire batteria"
+          }
+        ],
+        "medical_procedures": [
+          {
+            "item": "Elettrobisturi",
+            "status": "attenzione",
+            "notes": "Placche lontane dal device; laparo preferibile"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "IFU",
+          "citation": "Evera MRI IFU",
+          "url": "https://manuals.medtronic.com/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Abbott",
+      "family": "Gallant HF",
+      "model": "CRT‑D",
+      "device_type": "CRT-D",
+      "release_year": 2020,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "MRI‑Ready"
+      },
+      "compatibility": {
+        "medical_procedures": [
+          {
+            "item": "Radioterapia",
+            "status": "attenzione",
+            "notes": "Ridurre dose al device; follow‑up"
+          }
+        ]
+      }
+    },
+    {
+      "manufacturer": "Boston Scientific",
+      "family": "Resonate X4",
+      "model": "CRT‑D",
+      "device_type": "CRT-D",
+      "release_year": 2018,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "ImageReady"
+      },
+      "compatibility": {
+        "power_tools": [
+          {
+            "item": "Saldatrice ad arco",
+            "status": "attenzione",
+            "notes": "Percorso di ritorno lontano dal device"
+          }
+        ],
+        "aesthetic_devices": [
+          {
+            "item": "Magnetoterapia",
+            "status": "attenzione",
+            "notes": "Valutare caso per caso"
+          }
+        ]
+      }
+    },
+    {
+      "manufacturer": "Medtronic",
+      "family": "Reveal LINQ II",
+      "model": "LNQ22",
+      "device_type": "ILR",
+      "release_year": 2020,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "Per IFU; generalmente MRI compatibile"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Smartphone",
+            "status": "consentito",
+            "notes": ">=15 cm consigliati"
+          }
+        ]
+      },
+      "references": [
+        {
+          "type": "IFU",
+          "citation": "Reveal LINQ II Patient Manual",
+          "url": "https://manuals.medtronic.com/"
+        }
+      ]
+    },
+    {
+      "manufacturer": "Abbott",
+      "family": "Confirm Rx",
+      "model": "DM3500",
+      "device_type": "ILR",
+      "release_year": 2017,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "Per IFU"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Smartwatch",
+            "status": "consentito",
+            "notes": "Uso normale"
+          }
+        ]
+      }
+    },
+    {
+      "manufacturer": "Biotronik",
+      "family": "BioMonitor 3",
+      "model": "350",
+      "device_type": "ILR",
+      "release_year": 2019,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "ProMRI"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Auricolari magnetici",
+            "status": "attenzione",
+            "notes": ">=15–30 cm"
+          }
+        ]
+      }
+    },
+    {
+      "manufacturer": "Boston Scientific",
+      "family": "LUX‑Dx",
+      "model": "M301/M302",
+      "device_type": "ILR",
+      "release_year": 2020,
+      "mri": {
+        "label": "MR Conditional",
+        "field_strength": "1.5T/3T",
+        "conditions": "Per IFU"
+      },
+      "compatibility": {
+        "home_appliances": [
+          {
+            "item": "Casse Bluetooth",
+            "status": "consentito",
+            "notes": "Uso normale"
+          }
+        ]
+      }
+    }
+  ],
+  "texts": {
+    "mri_plain": "Se il tuo sistema è MR Conditional puoi eseguire una risonanza seguendo il protocollo del centro. Prima dell’esame si attiva la modalità MRI, durante l’esame sei monitorato, al termine si ripristinano le impostazioni. Se il tuo sistema non è MR Conditional il team CIED valuta rischi e benefici e indica il percorso più sicuro.",
+    "care_plain": [
+      "Tieni magneti potenti e accessori con magnete (cover con chiusura, cuffie, altoparlanti) a 15–30 cm dal device.",
+      "Evita di appoggiare il petto su piani a induzione. Cucina mantenendo 30–60 cm quando possibile.",
+      "Smartphone: porta nel taschino opposto rispetto al device o in pantaloni.",
+      "In aeroporto o negozi passa ai varchi senza sostare. Mostra la tessera CIED se richiesto.",
+      "Per interventi medici informa sempre prima i sanitari. Alcune terapie (p.es. diatermia) sono controindicate.",
+      "Controlla periodicamente la sede di impianto. Se noti arrossamento, tumefazione o febbre contatta il centro."
+    ]
+  }
+}
